@@ -1,0 +1,41 @@
+{
+  "experiment": "Super-Sub Rate Advantage v2 — Game-State-Controlled Analysis",
+  "date": "2026-07-05",
+  "scope": "WC 1982-2018, regulation only (minute_regulation <= 90)",
+  "data_sources": {
+    "primary": "joshfjelstul/world-cup-database (Kaggle, WC 1970-2018)",
+    "sensitivity_wc2022": "statsbombpy open data (competition_id=43, season_id=106)"
+  },
+  "commands": [
+    "python3 src/analyze_v2.py",
+    "python3 src/hero_chart_v2.py"
+  ],
+  "environment": {
+    "python": "3.12",
+    "packages": ["pandas", "matplotlib", "scipy", "numpy", "statsbombpy"],
+    "platform": "linux x86-64, CPU-only"
+  },
+  "key_parameters": {
+    "minute_regulation_cap": 90,
+    "tournament_scope": "WC-1982 through WC-2018",
+    "own_goals_excluded": true,
+    "sub_minutes_allocation": "entry-time stratum (scoreline at T_sub - 1)",
+    "starter_minutes_allocation": "time-varying scoreline, per-minute bin",
+    "goal_stratum_method": "scoreline at goal_minute - 1 (pre-goal state)"
+  },
+  "seed": "deterministic (no randomness)",
+  "results_summary": {
+    "Trailing": {"rate_ratio": 1.925, "ci_95": [1.439, 2.574], "p_fisher": 0.0},
+    "Tied": {"rate_ratio": 1.918, "ci_95": [1.425, 2.581], "p_fisher": 0.0001},
+    "Leading": {"rate_ratio": 3.086, "ci_95": [2.377, 4.005], "p_fisher": 0.0},
+    "cmh_chi2": 103.388,
+    "cmh_p": 0.0,
+    "verdict": "REVISED GREEN — sub advantage survives game-state control"
+  },
+  "wc2022_sensitivity": {
+    "rate_ratio": 2.071,
+    "sub_goals": 29,
+    "total_goals": 165,
+    "source": "statsbombpy open data"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "experiment": "Super-Sub Rate Advantage v2 \u2014 Game-State Controlled",
+  "scope": "WC 1982-2018, regulation only (minute_regulation <= 90)",
+  "n_matches": 592,
+  "n_regulation_goals": 1424,
+  "n_sub_entries": 2831,
+  "corrected_per_tournament": [
+    {
+      "tournament_id": "WC-1970",
+      "n_matches": 32,
+      "total_goals": 87,
+      "sub_goals": 3,
+      "starter_goals": 84,
+      "sub_minutes": 2817,
+      "starter_minutes": 60557,
+      "sub_rate_per90": 0.0958,
+      "starter_rate_per90": 0.1248,
+      "rate_ratio": 0.7677
+    },
+    {
+      "tournament_id": "WC-1974",
+      "n_matches": 38,
+      "total_goals": 94,
+      "sub_goals": 5,
+      "starter_goals": 89,
+      "sub_minutes": 2945,
+      "starter_minutes": 72295,
+      "sub_rate_per90": 0.1528,
+      "starter_rate_per90": 0.1108,
+      "rate_ratio": 1.3791
+    },
+    {
+      "tournament_id": "WC-1978",
+      "n_matches": 38,
+      "total_goals": 97,
+      "sub_goals": 6,
+      "starter_goals": 91,
+      "sub_minutes": 3197,
+      "starter_minutes": 72067,
+      "sub_rate_per90": 0.1689,
+      "starter_rate_per90": 0.1136,
+      "rate_ratio": 1.4863
+    },
+    {
+      "tournament_id": "WC-1982",
+      "n_matches": 52,
+      "total_goals": 141,
+      "sub_goals": 15,
+      "starter_goals": 126,
+      "sub_minutes": 4332,
+      "starter_minutes": 98659,
+      "sub_rate_per90": 0.3116,
+      "starter_rate_per90": 0.1149,
+      "rate_ratio": 2.7112
+    },
+    {
+      "tournament_id": "WC-1986",
+      "n_matches": 52,
+      "total_goals": 125,
+      "sub_goals": 11,
+      "starter_goals": 114,
+      "sub_minutes": 4614,
+      "starter_minutes": 98346,
+      "sub_rate_per90": 0.2146,
+      "starter_rate_per90": 0.1043,
+      "rate_ratio": 2.0567
+    },
+    {
+      "tournament_id": "WC-1990",
+      "n_matches": 52,
+      "total_goals": 109,
+      "sub_goals": 16,
+      "starter_goals": 93,
+      "sub_minutes": 4563,
+      "starter_minutes": 98397,
+      "sub_rate_per90": 0.3156,
+      "starter_rate_per90": 0.0851,
+      "rate_ratio": 3.71
+    },
+    {
+      "tournament_id": "WC-1994",
+      "n_matches": 52,
+      "total_goals": 137,
+      "sub_goals": 13,
+      "starter_goals": 124,
+      "sub_minutes": 4703,
+      "starter_minutes": 98257,
+      "sub_rate_per90": 0.2488,
+      "starter_rate_per90": 0.1136,
+      "rate_ratio": 2.1903
+    },
+    {
+      "tournament_id": "WC-1998",
+      "n_matches": 64,
+      "total_goals": 164,
+      "sub_goals": 14,
+      "starter_goals": 150,
+      "sub_minutes": 7962,
+      "starter_minutes": 118843,
+      "sub_rate_per90": 0.1583,
+      "starter_rate_per90": 0.1136,
+      "rate_ratio": 1.3931
+    },
+    {
+      "tournament_id": "WC-2002",
+      "n_matches": 64,
+      "total_goals": 155,
+      "sub_goals": 20,
+      "starter_goals": 135,
+      "sub_minutes": 7962,
+      "starter_minutes": 118769,
+      "sub_rate_per90": 0.2261,
+      "starter_rate_per90": 0.1023,
+      "rate_ratio": 2.2099
+    },
+    {
+      "tournament_id": "WC-2006",
+      "n_matches": 64,
+      "total_goals": 140,
+      "sub_goals": 22,
+      "starter_goals": 118,
+      "sub_minutes": 8535,
+      "starter_minutes": 118209,
+      "sub_rate_per90": 0.232,
+      "starter_rate_per90": 0.0898,
+      "rate_ratio": 2.5822
+    },
+    {
+      "tournament_id": "WC-2010",
+      "n_matches": 64,
+      "total_goals": 141,
+      "sub_goals": 15,
+      "starter_goals": 126,
+      "sub_minutes": 6970,
+      "starter_minutes": 119763,
+      "sub_rate_per90": 0.1937,
+      "starter_rate_per90": 0.0947,
+      "rate_ratio": 2.0456
+    },
+    {
+      "tournament_id": "WC-2014",
+      "n_matches": 64,
+      "total_goals": 158,
+      "sub_goals": 27,
+      "starter_goals": 131,
+      "sub_minutes": 7985,
+      "starter_minutes": 118735,
+      "sub_rate_per90": 0.3043,
+      "starter_rate_per90": 0.0993,
+      "rate_ratio": 3.0648
+    },
+    {
+      "tournament_id": "WC-2018",
+      "n_matches": 64,
+      "total_goals": 154,
+      "sub_goals": 15,
+      "starter_goals": 139,
+      "sub_minutes": 6950,
+      "starter_minutes": 119781,
+      "sub_rate_per90": 0.1942,
+      "starter_rate_per90": 0.1044,
+      "rate_ratio": 1.8599
+    }
+  ],
+  "strata_results": {
+    "Trailing": {
+      "sub_goals": 54,
+      "starter_goals": 288,
+      "sub_minutes": 25006,
+      "starter_minutes": 256701,
+      "sub_gp90": 0.1944,
+      "starter_gp90": 0.101,
+      "rate_ratio": 1.9248,
+      "ci_lo": 1.4393,
+      "ci_hi": 2.574,
+      "p_value_fisher": 0.0
+    },
+    "Tied": {
+      "sub_goals": 47,
+      "starter_goals": 607,
+      "sub_minutes": 23722,
+      "starter_minutes": 587579,
+      "sub_gp90": 0.1783,
+      "starter_gp90": 0.093,
+      "rate_ratio": 1.9179,
+      "ci_lo": 1.4254,
+      "ci_hi": 2.5805,
+      "p_value_fisher": 0.0001
+    },
+    "Leading": {
+      "sub_goals": 67,
+      "starter_goals": 361,
+      "sub_minutes": 15848,
+      "starter_minutes": 263479,
+      "sub_gp90": 0.3805,
+      "starter_gp90": 0.1233,
+      "rate_ratio": 3.0856,
+      "ci_lo": 2.3774,
+      "ci_hi": 4.0047,
+      "p_value_fisher": 0.0
+    }
+  },
+  "deployment_context": {
+    "Trailing": {
+      "pct_sub_entries": 35.2,
+      "pct_starter_minutes": 23.2,
+      "sub_entries": 996,
+      "starter_minutes": 256701
+    },
+    "Tied": {
+      "pct_sub_entries": 32.7,
+      "pct_starter_minutes": 53.0,
+      "sub_entries": 926,
+      "starter_minutes": 587579
+    },
+    "Leading": {
+      "pct_sub_entries": 32.1,
+      "pct_starter_minutes": 23.8,
+      "sub_entries": 909,
+      "starter_minutes": 263479
+    }
+  },
+  "cmh_chi2": 103.3879,
+  "cmh_p": 0.0,
+  "verdict": "REVISED GREEN \u2014 sub advantage survives game-state control",
+  "sub_entries_by_stratum": {
+    "Trailing": 996,
+    "Tied": 926,
+    "Leading": 909
+  }
+}

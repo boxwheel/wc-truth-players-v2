@@ -1,0 +1,11 @@
+{
+  "tournament": "WC-2022",
+  "source": "statsbombpy open data (competition_id=43, season_id=106)",
+  "n_matches": 64,
+  "sub_goals": 29,
+  "starter_goals": 136,
+  "total_goals": 165,
+  "sub_minutes": 11855,
+  "starter_minutes": 115135,
+  "rate_ratio": 2.071
+}
